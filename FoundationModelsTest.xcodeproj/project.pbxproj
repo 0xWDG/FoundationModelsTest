@@ -6,10 +6,6 @@
 	objectVersion = 77;
 	objects = {
 
-/* Begin PBXBuildFile section */
-		2B0C3BBB2E621B7B0059AB59 /* SwiftExtras in Frameworks */ = {isa = PBXBuildFile; productRef = 2B0C3BBA2E621B7B0059AB59 /* SwiftExtras */; };
-/* End PBXBuildFile section */
-
 /* Begin PBXContainerItemProxy section */
 		2B3286CD2E59C76800ABB449 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -56,7 +52,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				2B0C3BBB2E621B7B0059AB59 /* SwiftExtras in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -125,7 +120,6 @@
 			);
 			name = FoundationModelsTest;
 			packageProductDependencies = (
-				2B0C3BBA2E621B7B0059AB59 /* SwiftExtras */,
 			);
 			productName = AITest;
 			productReference = 2B3286BF2E59C76700ABB449 /* FoundationModelsTest.app */;
@@ -210,7 +204,6 @@
 			mainGroup = 2B3286B62E59C76700ABB449;
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
-				2B2162652E621AF200FCBA39 /* XCRemoteSwiftPackageReference "SwiftExtras" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 2B3286C02E59C76700ABB449 /* Products */;
@@ -632,25 +625,6 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
-
-/* Begin XCRemoteSwiftPackageReference section */
-		2B2162652E621AF200FCBA39 /* XCRemoteSwiftPackageReference "SwiftExtras" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/0xWDG/SwiftExtras";
-			requirement = {
-				branch = main;
-				kind = branch;
-			};
-		};
-/* End XCRemoteSwiftPackageReference section */
-
-/* Begin XCSwiftPackageProductDependency section */
-		2B0C3BBA2E621B7B0059AB59 /* SwiftExtras */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = 2B2162652E621AF200FCBA39 /* XCRemoteSwiftPackageReference "SwiftExtras" */;
-			productName = SwiftExtras;
-		};
-/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 2B3286B72E59C76700ABB449 /* Project object */;
 }

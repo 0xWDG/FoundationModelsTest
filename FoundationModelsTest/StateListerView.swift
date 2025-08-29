@@ -7,7 +7,6 @@
 
 import SwiftUI
 import FoundationModels
-import SwiftExtras
 
 struct Assistant1 {
     private let model = SystemLanguageModel.default

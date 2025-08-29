@@ -7,7 +7,6 @@
 
 import SwiftUI
 import FoundationModels
-import SwiftExtras
 
 struct ComedianView: View {
     @State private var instructions = "You're a comedian, you tell short jokes."
@@ -92,28 +91,6 @@ struct ComedianView: View {
         }
     }
 }
-//
-//public struct CustomError: Error {
-//    let message: String
-//
-//    /// Create a (custom) error.
-//    ///
-//    /// This allows you to create a custom error message.
-//    ///
-//    /// - Parameter message: The error message
-//    public init(message: String) {
-//        self.message = message
-//    }
-//}
-//
-//extension CustomError: LocalizedError {
-//    /// A localized message describing what error occurred.
-//    ///
-//    /// This is the error message wrapped in a `LocalizedStringKey`.
-//    public var errorDescription: String? {
-//        NSLocalizedString(message, comment: "")
-//    }
-//}
 
 #Preview {
     ComedianView()

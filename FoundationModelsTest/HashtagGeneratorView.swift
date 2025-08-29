@@ -7,7 +7,6 @@
 
 import SwiftUI
 import FoundationModels
-import SwiftExtras
 
 @Generable
 struct Tags {
